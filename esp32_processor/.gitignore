@@ -1,0 +1,8 @@
+build/
+sdkconfig
+sdkconfig.*
+.python-version
+.devcontainer
+*.log
+*.lock
+pytest_mqtt_tcp.py

@@ -1,0 +1,11 @@
+[package]
+name = "annsim25-xdevs-mqtt"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio ={ version = "1.0", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3" }
+xdevs = { git = "https://github.com/iscar-ucm/xdevs.rs.git", branch = "dev-rt", features = ["rt"] }
+xdevs_utils = { git = "https://github.com/iscar-ucm/xdevs.rs.git", branch = "dev-rt", features = ["dmt", "mqtt"] }

@@ -1,0 +1,55 @@
+{
+    "name": "efp",
+    "model": {
+        "components": {
+            "ef": {
+                "input": ["in_res"],
+                "output": ["out_req"],
+                "components": {
+                    "g": {
+                        "output": ["out_req"]
+                    },
+                    "t": {
+                        "input": ["in_req", "in_res"]
+                    }
+                },
+                "couplings": [
+                    {
+                        "port_from": "in_res",
+                        "component_to": "t",
+                        "port_to": "in_res"
+                    },
+                    {
+                        "component_from": "g",
+                        "port_from": "out_req",
+                        "component_to": "t",
+                        "port_to": "in_req"
+                    },
+                    {
+                        "component_from": "g",
+                        "port_from": "out_req",
+                        "port_to": "out_req"
+                    }
+                ]
+            },
+            "p": {
+                "input": ["in_req"],
+                "output": ["out_res"]
+            }
+        },
+        "couplings": [
+            {
+                "component_from": "ef",
+                "port_from": "out_req",
+                "component_to": "p",
+                "port_to": "in_req"
+            },
+            {
+                "component_from": "p",
+                "port_from": "out_res",
+                "component_to": "ef",
+                "port_to": "in_res"
+            }
+        ]
+    }
+}

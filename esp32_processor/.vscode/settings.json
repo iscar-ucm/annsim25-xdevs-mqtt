@@ -1,0 +1,10 @@
+{
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPath": "/Users/rcardenas/esp/v5.4/esp-idf",
+    "idf.openOcdConfigs": [
+        "board/esp32c6-builtin.cfg"
+    ],
+    "idf.port": "/dev/tty.usbmodem1101",
+    "idf.toolsPath": "/Users/rcardenas/.espressif",
+    "idf.flashType": "UART"
+}
